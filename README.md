@@ -1,8 +1,8 @@
 # Whop plugins
 
-Official Whop plugin for whatever AI agent you use. The source lives in
-[whopio/skills](https://github.com/whopio/skills); this repo only lists it in
-catalogs, so existing install commands keep working.
+Official Whop plugin for whatever AI agent you use. The Claude Code plugin's source
+lives in [whopio/skills](https://github.com/whopio/skills); this repo lists it in the
+catalog, so existing install commands keep working.
 
 ## Install
 
@@ -13,12 +13,13 @@ catalogs, so existing install commands keep working.
 /plugin install whop@whop
 ```
 
-Restart Claude Code, then run `/mcp`, pick `whop`, and sign in with Whop.
+Restart Claude Code, then run `/whop:connect`. To sign in, run `/mcp`, pick `whop`,
+and authenticate.
 
 **Grok Build**
 
-Install `whop` from the built-in marketplace. To authorize, open `/mcps`, select
-`whop`, and press `i`.
+Install `whop` from the built-in marketplace, then run `/whop-connect`. To authorize,
+open `/mcps`, select `whop`, and press `i`.
 
 Other agents (Codex, Cursor, Gemini, Kimi, Antigravity): see
 [whopio/skills](https://github.com/whopio/skills#install).
@@ -27,10 +28,12 @@ Other agents (Codex, Cursor, Gemini, Kimi, Antigravity): see
 
 | Client | Entry | Reads |
 | --- | --- | --- |
-| Claude Code | `.claude-plugin/marketplace.json` | `whopio/skills`, default branch |
-| Grok Build | [`clients/grok/marketplace-entry.json`](clients/grok/marketplace-entry.json) | `whopio/skills`, pinned to a commit in xAI's catalog |
+| Claude Code | `.claude-plugin/marketplace.json` | `whopio/skills`, pinned to a commit (`/claude/mcp`) |
+| Grok Build | [`clients/grok/marketplace-entry.json`](clients/grok/marketplace-entry.json) | [`dist/grok/whop`](dist/grok/whop) here, pinned to a commit in xAI's catalog (`/mcp`) |
 
-Change skills, the MCP config, and the icon in whopio/skills, not here.
+Claude Code changes go in whopio/skills; bump the `sha` here to ship them. Grok Build
+keeps its own copy in `dist/grok/whop` because it uses the full `/mcp` endpoint, which
+whopio/skills does not point at.
 
 ## License
 

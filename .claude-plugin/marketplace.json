@@ -13,7 +13,8 @@
       "name": "whop",
       "source": {
         "source": "github",
-        "repo": "whopio/skills"
+        "repo": "whopio/skills",
+        "sha": "123e0833e148392831c51da831dde8379e346f7b"
       },
       "description": "Official Whop integration (MCP Server + Skills). Sign in with your Whop account to launch websites, create products and checkout links, manage payments, refunds and disputes, run Meta and TikTok ads, form an LLC or C-corp, and read stats directly in Claude Code. Also helps you build on Whop: checkout, webhooks, memberships and billing, payouts, marketplaces, Whop apps, and migrating from Stripe.",
       "author": {
