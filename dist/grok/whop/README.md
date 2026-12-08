@@ -20,4 +20,4 @@ The official Whop plugin connects Grok to your Whop business through the hosted 
 - Privacy policy: https://whop.com/privacy
 - Source: https://github.com/whopio/plugins
 
-<!-- Generated from shared/README.md and clients/grok/ by ./scripts/build.sh — do not edit here. -->
+<!-- Hand-maintained: edit this copy directly. -->

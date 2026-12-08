@@ -13,7 +13,7 @@ catalog, so existing install commands keep working.
 /plugin install whop@whop
 ```
 
-Restart Claude Code, then run `/whop:connect`. To sign in, run `/mcp`, pick `whop`,
+Restart Claude Code, then run `/whop-developer:connect`. To sign in, run `/mcp`, pick `whop`,
 and authenticate.
 
 **Grok Build**
